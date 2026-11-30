@@ -1,3 +1,5 @@
+// Students details using structure
+
 #include <stdio.h>
 struct Student {
 int rollNo;
