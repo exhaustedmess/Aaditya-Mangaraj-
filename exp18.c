@@ -1,3 +1,5 @@
+// Employee details using structure array
+
 #include <stdio.h>
 struct Employee {
 int empId;
