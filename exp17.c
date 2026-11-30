@@ -1,3 +1,5 @@
+// Union memory sharing
+
 #include <stdio.h>
 union Data {
 int i;
