@@ -1,3 +1,5 @@
+//Employee details using struct array
+
 #include <stdio.h>
 int main() {
 int intArr[5];
