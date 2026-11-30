@@ -1,3 +1,5 @@
+// Triangle area using functions
+
 #include <stdio.h>
 float base, height; // global variables used by no-argument functions
 // (a) No arguments, no return value
