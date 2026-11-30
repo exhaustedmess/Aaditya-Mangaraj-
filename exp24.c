@@ -1,3 +1,5 @@
+// File handling students records
+
 #include <stdio.h>
 int main() {
 FILE *fp;
