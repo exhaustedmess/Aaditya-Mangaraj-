@@ -1,4 +1,4 @@
-//Employee details using struct array
+// Array memory address
 
 #include <stdio.h>
 int main() {
