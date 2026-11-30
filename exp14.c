@@ -1,3 +1,5 @@
+// Factorial using function
+
 #include <stdio.h>
 // Function declaration
 long factorial(int n);
