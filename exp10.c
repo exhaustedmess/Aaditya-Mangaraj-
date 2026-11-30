@@ -1,4 +1,4 @@
-// Write a pprogram to generatethe multiplication table of any number using while loop,do while loop and for loop 
+// Write a program to generate the multiplication table of any number using while loop,do while loop and for loop 
 
 #include <stdio.h>
 int main() {
