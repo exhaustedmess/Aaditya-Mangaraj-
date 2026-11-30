@@ -1,3 +1,5 @@
+// Swap using call by reference
+
 #include <stdio.h>
 // Function using call by reference
 void swap(int *a, int *b) {
